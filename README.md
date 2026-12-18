@@ -10,6 +10,8 @@ I built this for **Botha Digital**, my web side business in Johannesburg. It has
 > config. What's here: the agent instructions (skills), the config contract the agents write against, and one example
 > site built on a fictional business.
 
+**How it was built:** I designed the system (the workflow, the config contract, the checks and the guardrails) and wrote the agent skills. The Next.js/TypeScript engine itself was written by AI coding agents (Claude Code) under my direction and review. My own hand-written code is HTML, CSS and JavaScript.
+
 ---
 
 ## How it works
@@ -49,7 +51,7 @@ The interesting part is not generating a page, it's making the agent **safe to r
 - **Lessons written back into the skill.** When something went wrong (a screenshot was sent as a WhatsApp *sticker*, because a chat's only file input is the sticker maker), the fix became a rule plus a helper script, so it can't happen again.
 - **Stops at robot checks.** CAPTCHAs and rate-limit pages are handed to a human, never bypassed.
 
-## Stack
+## Project stack
 
 Next.js 16 · React 19 · TypeScript · zod · Tailwind 4 · three.js (optional WebGL hero, lazy-loaded) · libSQL/Turso (bookings + staff diary) · sharp (AVIF/WebP pipeline) · Vercel · Claude Code skills + Claude in Chrome · MCP connectors
 
